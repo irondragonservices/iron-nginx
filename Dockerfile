@@ -10,7 +10,7 @@ RUN CGO_ENABLED=0 go build -trimpath -ldflags '-w -s' -o /healthcheck .
 #
 
 # image used to copy our official nginx binaries
-FROM nginx:1.31.11@sha256:2170d9f5a3a9cf922bf9cf02f3fb5581343b331448594dbc305e0fa73dc10458 AS base
+FROM nginx:1.31.11@sha256:0a5607714d7a6d59ae5bd5fed951d93c0c2f5ceb22f33a3881b45f9583185d02 AS base
 
 # Fail the whole pipeline on the first failure. Without this the `ldd | awk |
 # while read` below reports success even when ldd finds nothing, and the image
